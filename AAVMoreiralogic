@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/8cfc297d5d98f679f999143928e1bffb.lua"))()
+loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/cc13c8dbddd31166e0304ecaf545989d.lua"))()
